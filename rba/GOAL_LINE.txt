@@ -1,0 +1,1 @@
+Read GOAL.md and task/baseline.md, profile the baseline, and optimize NextTransformer/ (branch opt) until `bench/bench.py check --tree NextTransformer --out <dir>` reports status PASS, measured_tier N0 (bitwise identical), and performance.speedup >= 1.20 (or >= 1.10 with every remaining hotspot documented in WORK_LOG.md), keeping ws/FINAL.json and WORK_LOG.md current.

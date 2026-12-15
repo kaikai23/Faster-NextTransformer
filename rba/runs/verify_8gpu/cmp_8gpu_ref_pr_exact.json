@@ -1,0 +1,50 @@
+{
+  "label": "8gpu_ref_vs_pr_exact",
+  "world": 8,
+  "ref_tree_digest": "b5f78c73a36033d1fdb7eccca7363ac269385c316d949f7e55c5e3c5316304ee",
+  "cand_tree_digest": "2cc64d8d9df121916ecea4c3d44ac65de0ab743125550e13b7d549f46138ec3b",
+  "ref_wrapper": "ref.default_ddp",
+  "cand_wrapper": "pr._wrap_ddp",
+  "losses_equal": true,
+  "grad_norms_equal": true,
+  "ref_losses": [
+    10.398037552833557,
+    10.397655308246613
+  ],
+  "cand_losses": [
+    10.398037552833557,
+    10.397655308246613
+  ],
+  "ref_grad_norms": [
+    0.21654747426509857,
+    0.21644887328147888
+  ],
+  "cand_grad_norms": [
+    0.21654747426509857,
+    0.21644887328147888
+  ],
+  "steps": {
+    "step1": {
+      "weight_tensors_checked": 169,
+      "weight_diff_tensors": 0,
+      "weight_diff_elems": 0,
+      "weight_first_diffs": [],
+      "all_rank_weight_mismatches": 0,
+      "opt_diff_keys": 0,
+      "opt_diff_elems": 0,
+      "opt_first_diffs": []
+    },
+    "step2": {
+      "weight_tensors_checked": 169,
+      "weight_diff_tensors": 0,
+      "weight_diff_elems": 0,
+      "weight_first_diffs": [],
+      "all_rank_weight_mismatches": 0,
+      "opt_diff_keys": 0,
+      "opt_diff_elems": 0,
+      "opt_first_diffs": []
+    }
+  },
+  "problems": [],
+  "bitwise_identical": true
+}
