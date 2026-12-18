@@ -1,0 +1,18 @@
+{
+  "label": "32gpu_real_mb8_ref_vs_pr_default",
+  "world": 32,
+  "step": 6,
+  "ref_shard_world": 32,
+  "cand_shard_world": 8,
+  "exact_opt_checked": false,
+  "events_checked": 6,
+  "event_diffs": 0,
+  "weight_tensors_checked": 169,
+  "weight_diff_tensors": 0,
+  "moment_tensors_checked": 46,
+  "moment_diff_tensors": 0,
+  "adamw_steps_checked": 19,
+  "rank_state_diffs": 0,
+  "problems": [],
+  "bitwise_identical": true
+}

@@ -1,0 +1,33 @@
+{
+  "task": "nexttransformer-32gpu",
+  "reference_commit": "f3a5e81615a3213e2bd382ce7bd84d34cf254914",
+  "reference_source_digest": "b5f78c73a36033d1fdb7eccca7363ac269385c316d949f7e55c5e3c5316304ee",
+  "evaluator_sha256": "494c00267d3f24f14e1540f01e8eaa4f7dae0d76b5e40fdac7e9ff7dea8c6fba",
+  "inputs": {
+    "native_manifest": {
+      "path": "$ASSETS/resources/native_manifest.json",
+      "kind": "sha256",
+      "digest": "7f37aebc75cf8b451fd9c9a1b19d71a6012f7f94678bf5dfbcb23aa12f6c5474"
+    },
+    "tokenizer": {
+      "path": "$ASSETS/resources/tokenizer/tokenizer.pkl",
+      "kind": "sha256",
+      "digest": "ae73c5f7a960edc56022dfd46a653df2b9b38d84456e5e9f48eb5e02a60c21c2"
+    },
+    "token_bytes": {
+      "path": "$ASSETS/resources/tokenizer/token_bytes.pt",
+      "kind": "sha256",
+      "digest": "0bae8cf2ec0dc77c382412f9eb4ed74681d38f6453b1f378d8251ea32192844d"
+    },
+    "shard_00000": {
+      "path": "$ASSETS/data/shard_00000.parquet",
+      "kind": "sha256",
+      "digest": "054ddbd98abf30d773c54de578fc9d579bafeb6c14e04e97bd36aa90e825bf9b"
+    },
+    "shard_06542": {
+      "path": "$ASSETS/data/shard_06542.parquet",
+      "kind": "sha256",
+      "digest": "769fe59d108dfd2cfa186c63173b83fbfb90a7adb3519519ba6eaa6ca9889f94"
+    }
+  }
+}

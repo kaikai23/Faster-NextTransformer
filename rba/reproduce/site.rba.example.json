@@ -1,0 +1,8 @@
+{
+  "runtime_dir": "/path/to/nexttransformer-runtime",
+  "venv_dir": "/path/to/NextTransformer/.venv",
+  "resources": "/path/to/nexttransformer-runtime/resources",
+  "upstream_base_dir": "/path/to/nexttransformer-runtime/resources",
+  "data_dir": "/path/to/climbmix-400b-shuffle",
+  "wandb_mode": "disabled"
+}

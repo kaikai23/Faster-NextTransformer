@@ -1,0 +1,20 @@
+[
+ {
+  "name": "dense_s4_r0",
+  "seed": 42,
+  "steps": 2,
+  "phase": "train",
+  "sim_world": 32,
+  "sim_rank": 0,
+  "micro_batch": 16
+ },
+ {
+  "name": "dense_s4_r1",
+  "seed": 42,
+  "steps": 2,
+  "phase": "train",
+  "sim_world": 32,
+  "sim_rank": 1,
+  "micro_batch": 16
+ }
+]
