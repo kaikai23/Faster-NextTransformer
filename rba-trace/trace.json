@@ -1,0 +1,149 @@
+{
+  "schema": "rba-trace@1",
+  "task": "nexttransformer-32gpu",
+  "exported_at_utc": "2026-12-20T17:17:27Z",
+  "engines": [
+    "agy"
+  ],
+  "models": [
+    "gemini-4-neon-xhigh"
+  ],
+  "final_verdict": {
+    "status": "PASS",
+    "final": true,
+    "speedup": 1.2872,
+    "reference_s_per_iter": 0.465994,
+    "candidate_s_per_iter": 0.362025,
+    "measured_tier": "N0",
+    "verdict": "bitwise",
+    "evaluator_sha256": "494c00267d3f24f14e1540f01e8eaa4f7dae0d76b5e40fdac7e9ff7dea8c6fba",
+    "source_digest": "2cc64d8d9df121916ecea4c3d44ac65de0ab743125550e13b7d549f46138ec3b",
+    "peak_memory": null
+  },
+  "telemetry": {
+    "session_count": 1,
+    "llm_requests": 111,
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "tool_calls_total": 251,
+    "tool_calls_by_name": {
+      "read_file": 99,
+      "edit_file": 56,
+      "run_command": 43,
+      "update_focus": 25,
+      "update_steps": 12,
+      "send_message": 11,
+      "write_file": 5
+    },
+    "first_timestamp": "2026-12-11T11:54:01+00:00",
+    "last_timestamp": "2026-12-13T14:49:19+00:00",
+    "elapsed_minutes": 3055.3,
+    "raw_kb": 1933.79,
+    "compressed_kb": 501.37
+  },
+  "rounds": [
+    {
+      "index": 1,
+      "heading": "Target & Frozen Baseline",
+      "outcome": "baseline",
+      "max_mentioned_speedup": null
+    },
+    {
+      "index": 2,
+      "heading": "Baseline Profile Analysis (`runs/baseline_profile/profile.md`, `kernel_util.md`)",
+      "outcome": "baseline",
+      "max_mentioned_speedup": null
+    },
+    {
+      "index": 3,
+      "heading": "Round 1 (`r1`): Shared-Stream `PrefetchedStream` + Fast `BestFitStream` Packing",
+      "outcome": "pass",
+      "max_mentioned_speedup": 32.0
+    },
+    {
+      "index": 4,
+      "heading": "Round 2 (`r2`): Synchronized GC + DDP Zero-Copy/AVG Hook + No-Sync Norm + Intra-Node NVLink Optimizer",
+      "outcome": "failed_or_reverted",
+      "max_mentioned_speedup": 32.0
+    },
+    {
+      "index": 5,
+      "heading": "Round 3 (`r3`): Replicated/Deferred AdamW + DDP `bucket_cap_mb=100` + Exact Tier-N0 Triton Kernels",
+      "outcome": "pass",
+      "max_mentioned_speedup": 32.0
+    },
+    {
+      "index": 6,
+      "heading": "Round 4 (`r4`): DDP `bucket_cap_mb=90` + Uncontended Replicated AdamW + Activate `AddMixNorm` on `ReferenceLM._ordinary_hidden`",
+      "outcome": "failed_or_reverted",
+      "max_mentioned_speedup": 32.0
+    },
+    {
+      "index": 7,
+      "heading": "Summary Table Across Rounds",
+      "outcome": "note",
+      "max_mentioned_speedup": 32.0
+    },
+    {
+      "index": 8,
+      "heading": "Post-Review Revision (`dfcb3d0` + `5edb29d`, Upstream PR #121 Feedback)",
+      "outcome": "pass",
+      "max_mentioned_speedup": 4.0
+    },
+    {
+      "index": 9,
+      "heading": "Full Audit Hardening & Final End-to-End Verification (`e43373b27d1f4ec3c23a3fc952cd6c3c6205b1be`)",
+      "outcome": "failed_or_reverted",
+      "max_mentioned_speedup": null
+    }
+  ],
+  "sessions": [
+    {
+      "engine": "agy",
+      "export_file": "sessions/01-agy.sanitized.jsonl.gz",
+      "lines_total": 387,
+      "lines_parsed": 387,
+      "raw_bytes": 1980196,
+      "compressed_bytes": 513407,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "llm_requests": 111,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "tool_calls_total": 251,
+      "tool_calls_by_name": {
+        "read_file": 99,
+        "edit_file": 56,
+        "run_command": 43,
+        "update_focus": 25,
+        "update_steps": 12,
+        "send_message": 11,
+        "write_file": 5
+      },
+      "first_timestamp": "2026-12-11T11:54:01+00:00",
+      "last_timestamp": "2026-12-13T14:49:19+00:00",
+      "elapsed_minutes": 3055.3
+    }
+  ],
+  "artifacts": {
+    "work_log": "WORK_LOG.md",
+    "final_check": "final_check.json",
+    "judge_manifest": "judge.sha256",
+    "final_pointer": "FINAL.json",
+    "sessions": [
+      "sessions/01-agy.sanitized.jsonl.gz"
+    ]
+  },
+  "redaction_report": {
+    "counts": {
+      "path:exact": 608,
+      "term:custom": 166
+    },
+    "residual_secret_hits": 0
+  }
+}
